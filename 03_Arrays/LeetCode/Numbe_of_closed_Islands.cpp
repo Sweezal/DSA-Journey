@@ -13,6 +13,8 @@ public:
             closed = false;
         grid[r][c] = 1;
 
+        
+
         dfs(grid, r + 1, c, closed);
         dfs(grid, r - 1, c, closed);
         dfs(grid, r, c + 1, closed);
