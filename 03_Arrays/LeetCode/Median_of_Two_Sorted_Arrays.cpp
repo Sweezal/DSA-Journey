@@ -12,6 +12,7 @@ public:
             int cut1 = (low + high) / 2;
             int cut2 = (m + n + 1) / 2 - cut1;
 
+            
             int left1 = (cut1 == 0) ? INT_MIN : nums1[cut1 - 1];
             int left2 = (cut2 == 0) ? INT_MIN : nums2[cut2 - 1];
 
