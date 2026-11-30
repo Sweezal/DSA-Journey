@@ -8,6 +8,7 @@ public:
 
             
             int count = 0;
+            
 
             while (n > 0) {
                 n /= 10;
@@ -18,6 +19,7 @@ public:
                 tot++;
             }
         }
+        
 
         return tot;
     }
